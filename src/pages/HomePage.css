@@ -1,0 +1,116 @@
+.hero {
+  background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+  border-radius: 20px;
+  padding: 60px 40px;
+  text-align: center;
+  color: white;
+  margin-bottom: 40px;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 25px;
+  opacity: 0.95;
+}
+
+.btn-primary {
+  background-color: white;
+  color: #ff6b35;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 16px;
+  transition: transform 0.3s;
+  display: inline-block;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+}
+
+/* Популярные товары — первый блок после баннера */
+.popular-section {
+  margin-bottom: 50px;
+}
+
+.popular-section h2 {
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* Акции — второй блок, с отступом сверху */
+.promos-section {
+  margin-bottom: 50px;
+}
+
+.promos-section h2 {
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.promos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.promo-card {
+  background: linear-gradient(135deg, #fff5e8 0%, #ffe8d6 100%);
+  padding: 20px;
+  border-radius: 12px;
+  border-left: 5px solid #ff6b35;
+}
+
+.promo-card h3 {
+  color: #ff6b35;
+  margin-bottom: 10px;
+}
+
+.promo-discount {
+  display: inline-block;
+  background-color: #ff4444;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.promo-card small {
+  display: block;
+  color: #666;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.view-all {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.btn-secondary {
+  color: #ff6b35;
+  font-weight: 600;
+  padding: 10px 25px;
+  border: 2px solid #ff6b35;
+  border-radius: 30px;
+  transition: all 0.3s;
+  display: inline-block;
+}
+
+.btn-secondary:hover {
+  background-color: #ff6b35;
+  color: white;
+}

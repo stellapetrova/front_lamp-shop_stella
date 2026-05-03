@@ -1,0 +1,60 @@
+.contacts-page h1 {
+  margin-bottom: 30px;
+}
+
+.contacts-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.info-card, .map-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px;
+}
+
+.info-card h2, .map-card h2 {
+  color: #ff6b35;
+  margin-bottom: 25px;
+}
+
+.info-item {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.info-item .icon {
+  font-size: 24px;
+  min-width: 40px;
+}
+
+.info-item strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.info-item p {
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.map-placeholder {
+  background: #f0f0f0;
+  border-radius: 8px;
+  margin: 20px 0;
+  text-align: center;
+}
+
+.map-placeholder img {
+  width: 100%;
+  border-radius: 8px;
+  min-height: 250px;
+  object-fit: cover;
+}
+
+.map-card p {
+  color: #666;
+  text-align: center;
+}
