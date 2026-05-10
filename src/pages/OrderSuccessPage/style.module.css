@@ -1,0 +1,91 @@
+.orderSuccessPage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 70vh;
+}
+
+.successCard {
+  text-align: center;
+  background: #fff;
+  padding: 50px;
+  border-radius: 20px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.successIcon {
+  font-size: 64px;
+  margin-bottom: 20px;
+}
+
+.successCard h1 {
+  color: #4caf50;
+  margin-bottom: 15px;
+  font-size: 28px;
+}
+
+.orderId {
+  font-size: 18px;
+  font-weight: bold;
+  color: #ff6b35;
+  margin: 15px 0;
+  padding: 10px;
+  background-color: #fff5e8;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+.successCard p {
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.successActions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.btnPrimary {
+  background-color: #ff6b35;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.btnPrimary:hover {
+  background-color: #e55a2b;
+}
+
+.btnSecondary {
+  background-color: #f0f0f0;
+  color: #333;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.btnSecondary:hover {
+  background-color: #e0e0e0;
+}
+
+@media (max-width: 768px) {
+  .successCard {
+    padding: 30px 20px;
+    margin: 20px;
+  }
+  
+  .successCard h1 {
+    font-size: 24px;
+  }
+  
+  .successActions {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

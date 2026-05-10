@@ -1,0 +1,179 @@
+.reviewsPage .pageTitle {
+  margin-bottom: 30px;
+  font-size: 32px;
+  color: #333;
+}
+
+.reviewsLayout {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 30px;
+}
+
+.reviewsList {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.reviewsFilter {
+  margin-bottom: 25px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.reviewsFilter label {
+  font-weight: 500;
+  color: #555;
+}
+
+.reviewsFilter select {
+  padding: 8px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  flex: 1;
+  min-width: 200px;
+}
+
+.noReviews {
+  text-align: center;
+  padding: 40px 20px;
+  color: #666;
+}
+
+.reviewCard {
+  border-bottom: 1px solid #eee;
+  padding: 20px 0;
+}
+
+.reviewCard:last-child {
+  border-bottom: none;
+}
+
+.reviewProduct {
+  margin-bottom: 10px;
+}
+
+.reviewProduct strong {
+  color: #ff6b35;
+}
+
+.reviewHeader {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.reviewEmail {
+  font-weight: 500;
+  color: #333;
+}
+
+.reviewRating {
+  color: #ffc107;
+}
+
+.reviewDate {
+  color: #999;
+  font-size: 12px;
+}
+
+.reviewText {
+  color: #555;
+  line-height: 1.5;
+}
+
+.reviewFormContainer {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  height: fit-content;
+  position: sticky;
+  top: 100px;
+}
+
+.reviewFormContainer h3 {
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #ff6b35;
+  color: #333;
+}
+
+.reviewSuccess {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.reviewForm .formGroup {
+  margin-bottom: 15px;
+}
+
+.reviewForm label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.reviewForm input,
+.reviewForm select,
+.reviewForm textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.reviewForm input:focus,
+.reviewForm select:focus,
+.reviewForm textarea:focus {
+  outline: none;
+  border-color: #ff6b35;
+}
+
+.submitReview {
+  background-color: #ff6b35;
+  color: white;
+  padding: 12px;
+  border-radius: 30px;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 10px;
+  transition: background-color 0.3s;
+}
+
+.submitReview:hover {
+  background-color: #e55a2b;
+}
+
+@media (max-width: 768px) {
+  .reviewsLayout {
+    grid-template-columns: 1fr;
+  }
+  
+  .reviewFormContainer {
+    position: static;
+  }
+  
+  .reviewsFilter {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .reviewsFilter select {
+    width: 100%;
+  }
+  
+  .reviewHeader {
+    gap: 10px;
+  }
+}

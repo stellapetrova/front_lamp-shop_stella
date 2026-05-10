@@ -1,0 +1,107 @@
+.contactsPage .pageTitle {
+  margin-bottom: 30px;
+  font-size: 32px;
+  color: #333;
+}
+
+.contactsLayout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.infoCard, .mapCard {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px;
+}
+
+.infoCard h2, .mapCard h2 {
+  color: #ff6b35;
+  margin-bottom: 25px;
+  font-size: 22px;
+}
+
+.infoItem {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+  align-items: flex-start;
+}
+
+.infoItem .icon {
+  font-size: 24px;
+  min-width: 40px;
+}
+
+.infoItem strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.infoItem p {
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.mapPlaceholder {
+  background: #f0f0f0;
+  border-radius: 8px;
+  margin: 20px 0;
+  text-align: center;
+  overflow: hidden;
+}
+
+.mapPlaceholder img {
+  width: 100%;
+  border-radius: 8px;
+  min-height: 250px;
+  object-fit: cover;
+}
+
+.mapCard p {
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.routeInfo {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #f8f8f8;
+  border-radius: 8px;
+}
+
+.routeInfo span {
+  font-weight: 600;
+  color: #ff6b35;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.routeInfo ul {
+  margin-left: 20px;
+  color: #555;
+}
+
+.routeInfo li {
+  margin-bottom: 5px;
+}
+
+@media (max-width: 768px) {
+  .contactsPage .pageTitle {
+    font-size: 28px;
+  }
+  
+  .contactsLayout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infoCard, .mapCard {
+    padding: 20px;
+  }
+  
+  .infoItem {
+    margin-bottom: 20px;
+  }
+}

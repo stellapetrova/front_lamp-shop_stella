@@ -1,0 +1,163 @@
+.catalogPage .pageTitle {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.catalogLayout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 30px;
+}
+
+.filtersSidebar {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  height: fit-content;
+  position: sticky;
+  top: 100px;
+}
+
+.filtersSidebar h3 {
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #ff6b35;
+}
+
+.filterGroup {
+  margin-bottom: 20px;
+}
+
+.filterGroup label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #555;
+}
+
+.priceFilters {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.priceFilters input {
+  width: 100px;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.filterGroup select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.clearFilters {
+  background: none;
+  color: #ff6b35;
+  border: 1px solid #ff6b35;
+  padding: 8px 15px;
+  border-radius: 20px;
+  width: 100%;
+  margin-top: 10px;
+  transition: all 0.3s;
+}
+
+.clearFilters:hover {
+  background-color: #ff6b35;
+  color: white;
+}
+
+.catalogHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.searchBox {
+  position: relative;
+}
+
+.searchBox input {
+  padding: 10px 15px;
+  padding-right: 40px;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  width: 250px;
+}
+
+.searchBox span {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #999;
+}
+
+.resultsCount {
+  color: #666;
+}
+
+.productsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 40px;
+  padding: 20px 0;
+}
+
+.pagination button {
+  padding: 8px 20px;
+  background-color: #ff6b35;
+  color: white;
+  border-radius: 25px;
+  font-weight: 500;
+}
+
+.pagination button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.pageInfo {
+  font-weight: 500;
+}
+
+.noResults {
+  text-align: center;
+  padding: 50px;
+  font-size: 18px;
+  color: #999;
+}
+
+@media (max-width: 768px) {
+  .catalogLayout {
+    grid-template-columns: 1fr;
+  }
+  
+  .filtersSidebar {
+    position: static;
+  }
+  
+  .priceFilters input {
+    width: 100%;
+  }
+  
+  .searchBox input {
+    width: 100%;
+  }
+}
